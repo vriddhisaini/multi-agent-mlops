@@ -1,0 +1,4 @@
+.env
+venv/
+mlruns/
+data/rag_stores.pkl

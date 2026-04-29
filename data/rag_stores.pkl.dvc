@@ -1,0 +1,5 @@
+outs:
+- md5: 20075aa12de89250e4dc55893f1939ca
+  size: 4334417
+  hash: md5
+  path: rag_stores.pkl
