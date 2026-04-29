@@ -1,4 +1,22 @@
-.env
+
+# Python
 venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# MLOps artifacts
 mlruns/
+logs/
 data/rag_stores.pkl
+
+# Secrets
+.env
+
+# IDE
+.vscode/
+.DS_Store
+
+# DVC
+.dvc/cache/
+.dvc/tmp/
